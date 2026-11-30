@@ -69,6 +69,6 @@ jobs:
     steps:
       - uses: actions/upload-artifact/merge@v6
         with:
-          name: zengl-2.7.3
+          name: zengl-2.7.4
           pattern: package-*
           delete-merged: true

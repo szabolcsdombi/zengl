@@ -5,7 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
-# [main](https://github.com/szabolcsdombi/zengl/compare/2.7.3...main)
+# [main](https://github.com/szabolcsdombi/zengl/compare/2.7.4...main)
+
+# [2.7.4](https://github.com/szabolcsdombi/zengl/compare/2.7.3...2.7.4)
+
+- Fixed half float image formats `r16float`, `rg16float`, `rgba16float`
+- Added free-threaded wheels
+- Added pyodide wheels
+- Added linux arm64 and windows arm64 wheels
 
 # [2.7.3](https://github.com/szabolcsdombi/zengl/compare/2.7.2...2.7.3)
 

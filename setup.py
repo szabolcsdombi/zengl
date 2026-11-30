@@ -50,7 +50,7 @@ with open('README.md') as readme:
 
 setup(
     name='zengl',
-    version='2.7.3',
+    version='2.7.4',
     ext_modules=[ext],
     py_modules=['_zengl'],
     license='MIT',
