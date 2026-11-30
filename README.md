@@ -14,6 +14,13 @@ pip install zengl
 
 ZenGL is a low level graphics library. Works on all platforms including the browser.
 
+> [!NOTE]
+> ZenGL got mostly folded back into [ModernGL 6](https://github.com/moderngl/moderngl) (currently in beta).
+> ZenGL was created because its design could not be brought into ModernGL at the time. Now it can.
+> Both libraries run in the browser and both support pipelines.
+> ZenGL is still maintained and may still have advantages or downsides compared to ModernGL 6.
+> The benefits of ZenGL are now available in ModernGL 6 too.
+
 ## Description
 
 - **Context** is the root object to access OpenGL
